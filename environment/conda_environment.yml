@@ -1,0 +1,91 @@
+name: padel-analysis
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+
+dependencies:
+  # Core Python
+  - python=3.9
+  
+  # PyTorch and Deep Learning
+  - pytorch>=2.0.0
+  - torchvision>=0.15.0
+  - torchaudio>=2.0.0
+  - pytorch-cuda=11.8  # For CUDA 11.8, change to 12.1 for newer CUDA
+  
+  # Computer Vision
+  - opencv>=4.8.0
+  - pillow>=9.5.0
+  
+  # Scientific Computing
+  - numpy>=1.21.0
+  - scipy>=1.9.0
+  - pandas>=2.0.0
+  - scikit-learn>=1.3.0
+  
+  # Visualization
+  - matplotlib>=3.7.0
+  - seaborn>=0.12.0
+  
+  # Data Processing
+  - pyyaml>=6.0
+  - tqdm>=4.65.0
+  
+  # Jupyter (optional)
+  - jupyter>=1.0.0
+  - ipykernel>=6.25.0
+  
+  # Development Tools
+  - pytest>=7.4.0
+  - black>=23.7.0
+  - flake8>=6.0.0
+  
+  # System utilities
+  - psutil>=5.9.0
+  - requests>=2.31.0
+  
+  # Pip dependencies (packages not available via conda)
+  - pip
+  - pip:
+    # YOLO and Ultralytics
+    - ultralytics>=8.0.0
+    
+    # Video Processing
+    - imageio>=2.31.0
+    - imageio-ffmpeg>=0.4.8
+    
+    # Model Export
+    - onnx>=1.14.0
+    - onnxruntime>=1.15.0
+    - onnxruntime-gpu>=1.15.0
+    
+    # Logging
+    - loguru>=0.7.0
+    
+    # Web Interface (optional)
+    - flask>=2.3.0
+    - flask-cors>=4.0.0
+    
+    # Progress and Utilities
+    - rich>=13.5.0
+    
+    # Hardware info
+    - py-cpuinfo>=9.0.0
+    
+    # Development
+    - pre-commit>=3.3.0
+    
+    # Documentation (optional)
+    - sphinx>=7.1.0
+    
+    # Optional: Experiment tracking
+    # - wandb>=0.15.0
+    # - mlflow>=2.5.0
+    
+    # Optional: TensorRT (NVIDIA GPUs only)
+    # - tensorrt>=8.6.0
+    
+    # Optional: Core ML (Apple devices)
+    # - coremltools>=6.3.0

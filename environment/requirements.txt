@@ -1,0 +1,97 @@
+# Padel Stroke Video Analysis - Requirements
+# Install with: pip install -r requirements.txt
+
+# Core Deep Learning Framework
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# YOLO and Ultralytics
+ultralytics>=8.0.0
+
+# Computer Vision
+opencv-python>=4.8.0
+opencv-contrib-python>=4.8.0
+Pillow>=9.5.0
+
+# Scientific Computing
+numpy>=1.21.0
+scipy>=1.9.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Data Processing
+PyYAML>=6.0
+tqdm>=4.65.0
+
+# Video Processing
+imageio>=2.31.0
+imageio-ffmpeg>=0.4.8
+
+# Model Export and Deployment
+onnx>=1.14.0
+onnxruntime>=1.15.0
+onnxruntime-gpu>=1.15.0  # For GPU acceleration
+
+# Optional: TensorRT (NVIDIA GPUs)
+# tensorrt>=8.6.0  # Uncomment if using NVIDIA GPUs
+
+# Optional: Core ML (Apple devices)
+# coremltools>=6.3.0  # Uncomment for Apple device deployment
+
+# Jupyter Notebook Support (optional)
+jupyter>=1.0.0
+ipykernel>=6.25.0
+
+# Logging and Monitoring
+loguru>=0.7.0
+
+# API and Web Interface (optional)
+flask>=2.3.0
+flask-cors>=4.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Code Quality
+black>=23.7.0
+flake8>=6.0.0
+isort>=5.12.0
+
+# Progress Bars and Utilities
+rich>=13.5.0
+
+# GPU Memory Management
+psutil>=5.9.0
+
+# Configuration Management
+hydra-core>=1.3.0  # Optional: For advanced configuration
+
+# Documentation
+sphinx>=7.1.0  # Optional: For generating documentation
+
+# Development Dependencies (optional)
+pre-commit>=3.3.0  # For code quality checks
+
+# System Information
+py-cpuinfo>=9.0.0  # For hardware detection
+
+# Additional Utilities
+pathlib2>=2.3.7  # Python < 3.4 compatibility
+requests>=2.31.0  # For data downloading
+
+# Optional: Weights & Biases (experiment tracking)
+# wandb>=0.15.0  # Uncomment for experiment tracking
+
+# Optional: MLflow (experiment tracking)
+# mlflow>=2.5.0  # Uncomment for experiment tracking
+
+# Note: Install PyTorch with CUDA support if using GPU:
+# For CUDA 11.8: pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+# For CUDA 12.1: pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+# For CPU only: pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
